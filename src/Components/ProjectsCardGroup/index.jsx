@@ -1,7 +1,12 @@
 import prepair_icon from "../../image/planks.png";
+import mern_cypr from "../../image/merncyp.png";
+import ah_icon from "../../image/artihublogo.png";
 import payment_center_icon from "../../image/pay_center.png";
 import amazon_icon from "../../image/amazon.png";
 import "./style.css";
+import {
+  SportsBasketball,
+} from "@mui/icons-material";
 
 const ProjectsCardGroup = () => {
   return (
@@ -9,28 +14,28 @@ const ProjectsCardGroup = () => {
       <ul className="project-card-ul">
         
         <li className="project-card one">
-        <a className="card-link" href="https://github.com/Luisfeliz3/prepair">
+        <a className="card-link" href="https://sporty-urban-ecommerce.onrender.com/">
           <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
-            <img
+            {/* <img
               alt="prepair_icon"
               src={prepair_icon}
+              
               width="400"
               className="h-7 w-7 rounded-full tranparente"
-            />
+            /> */}
+               <SportsBasketball sx={{ mr: 0 }} />
           </div>
           <h2>
-          Prepair: An application used to build DIY home furniture. 
-          The application makes building it at home easy! A click-and-order concept.
+          Urban Athlete: An e-commerce application used to launch your own online store.
           </h2>
           <p className="project-card-paragraph">
-          Moving to a new place? Need custom furniture? 
-          The Prepair app helps you choose materials, 
-          measurements, & build custom pieces like tables, 
-          chairs, & more, ensuring you avoid mistakes.
-          No more hassles hunting for materials & puzzling intructions to build your unit.
-          Choose what to build, choose materials, measurements, click & buy !
+            Looking to launch your own e-commerce shop. This Application will do just that! 
+            Complete online shopping with cart and checkout functionality. Using Stripe Api to 
+            process consumer purchases. This App can be used to sell all types of products.
+            With an admin dashboard to upload new products and price changes on the fly. Configured 
+            with a back-end that keeps your products data consistent. With a user friendly UI design.
           </p>
-          <a className="app-links" href="https://github.com/Luisfeliz3/prepair">
+          <a className="app-links" href="https://sporty-urban-ecommerce.onrender.com/">
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -41,7 +46,7 @@ const ProjectsCardGroup = () => {
                 fill="currentColor"
               ></path>
             </svg>
-            <span class="ml-2"><a href="https://github.com/Luisfeliz3/paymentcenter">GitHub</a></span>
+            <span class="ml-2"><a href="https://github.com/Luisfeliz3/sporty-urban-ecommerce">GitHub</a></span>
             
           </a>
           </a>
@@ -58,7 +63,7 @@ const ProjectsCardGroup = () => {
             />
           </div>
           <h2>
-          Payment Center: An application that mimics the AMEX application 
+          Payment Center: An application that simulates the AMEX application 
           I helped develop while working on the MYCA Team.
           </h2>
           <p className="project-card-paragraph">
@@ -86,6 +91,111 @@ const ProjectsCardGroup = () => {
           </a>
         </li>
         <li className="project-card three">
+        <a className="card-links" href="https://artist-hub-ebw6.onrender.com">
+          <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
+            <img
+              alt="artist_hub_icon"
+              src={ah_icon}
+              width="400"
+              className="h-7 w-7 rounded-full transparent"
+            />
+          </div>
+          <h2>
+          Artist Hub: Connect directly with artists, shop exclusive merch, 
+          and experience music like never before on the ultimate creator-commerce platform.
+          </h2>
+          <p className="project-card-paragraph">
+          The Concept : An application that allows both artist and fans to come together
+          and connect on a more exclusive level. This app will allow the artist to have a 
+          one stop shop to show off their social media presence, views, concerts, merch and any new updates 
+          happening on the artist level. All platforms come together here and display updates on your favorite artist! 
+          </p>
+          <a className="app-links" href="">
+          <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              class="h-6 w-6 flex-none"
+            >
+              <path
+                d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            <span class="ml-2"><a href="https://github.com/Luisfeliz3/artist-hub">GitHub</a></span>
+          </a>
+          </a>
+        </li>
+        <li className="project-card four">
+        <a className="card-links" href="https://github.com/Luisfeliz3/cyptestrwa">
+          <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
+            <img
+              alt="mern_cypr"
+              src={mern_cypr}
+              width="400"
+              className="h-7 w-7 rounded-full tranparente"
+            />
+          </div>
+          <h2>
+          MERN CYPRESS Dockerized Automation Testing Framework download and test your app!
+          </h2>
+          <p className="project-card-paragraph">
+        I initially built this framework to explore and leverage the features Cypress offers. 
+        Cypress JS runs tests directly in the browser, enabling direct DOM access, automatic waiting, 
+        time-travel debugging with snapshots, network traffic control (stubbing and spying),
+         and automatic screenshots and videos—all while providing an excellent developer experience. 
+         The framework includes a testable application and is dockerized for future use.
+          </p>
+          <a className="app-links" href="https://github.com/Luisfeliz3/cyptestrwa">
+          <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              class="h-6 w-6 flex-none"
+            >
+              <path
+                d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            <span class="ml-2"><a href="https://github.com/Luisfeliz3/cyptestrwa">GitHub</a></span>
+          </a>
+          </a>
+        </li>
+        <li className="project-card five">
+        <a className="card-links" href="https://github.com/Luisfeliz3/prepair">
+          <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
+            <img
+              alt="prepair_icon"
+              src={prepair_icon}
+              width="400"
+              className="h-7 w-7 rounded-full tranparente"
+            />
+          </div>
+          <h2>
+          Prepair: An application used to build DIY home furniture. 
+          The application makes building it at home easy! A click-and-order concept.
+          </h2>
+          <p className="project-card-paragraph">
+          Moving to a new place? Need custom furniture? The Prepair app helps you choose materials, 
+          measurements, & build custom pieces like tables, chairs, & more, ensuring you avoid mistakes. 
+          No more hassles hunting for materials & puzzling instructions to build your unit. Choose what to build, 
+          choose materials, measurements, click & buy !
+          </p>
+          <a className="app-links" href="https://github.com/Luisfeliz3/prepair">
+          <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              class="h-6 w-6 flex-none"
+            >
+              <path
+                d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            <span class="ml-2">GitHub</span>
+          </a>
+          </a>
+        </li>
+        <li className="project-card six">
         <a className="card-links" href="https://github.com/Luisfeliz3/amazon-clone">
           <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
             <img
@@ -123,41 +233,7 @@ const ProjectsCardGroup = () => {
           </a>
           </a>
         </li>
-        {/* <li className="project-card">
-          <div className="logo relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 ring-1 ring-zinc-900/5 dark:border dark:border-zinc-700/50 dark:bg-zinc-800 dark:ring-0">
-            <img
-              alt="prepair_icon"
-              src={amazon_icon}
-              width="400"
-              className="h-7 w-7 rounded-full tranparente"
-            />
-          </div>
-          <h2>
-            Prepair :An Appplication used to build DIY home furniture. The
-            Applications make building easy{" "}
-          </h2>
-          <p className="project-card-paragraph">
-            If you do find this paragraph tool useful, please do us a favor and
-            let us know how you're using it. It's greatly beneficial for us to
-            know the different ways this tool is being used so we can improve it
-            with updates. This is especially true since there are times when the
-            generators we create get used in completely unanticipated ways from
-            when we initially created them.{" "}
-          </p>
-          <a className="app-links">
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              class="h-6 w-6 flex-none"
-            >
-              <path
-                d="M15.712 11.823a.75.75 0 1 0 1.06 1.06l-1.06-1.06Zm-4.95 1.768a.75.75 0 0 0 1.06-1.06l-1.06 1.06Zm-2.475-1.414a.75.75 0 1 0-1.06-1.06l1.06 1.06Zm4.95-1.768a.75.75 0 1 0-1.06 1.06l1.06-1.06Zm3.359.53-.884.884 1.06 1.06.885-.883-1.061-1.06Zm-4.95-2.12 1.414-1.415L12 6.344l-1.415 1.413 1.061 1.061Zm0 3.535a2.5 2.5 0 0 1 0-3.536l-1.06-1.06a4 4 0 0 0 0 5.656l1.06-1.06Zm4.95-4.95a2.5 2.5 0 0 1 0 3.535L17.656 12a4 4 0 0 0 0-5.657l-1.06 1.06Zm1.06-1.06a4 4 0 0 0-5.656 0l1.06 1.06a2.5 2.5 0 0 1 3.536 0l1.06-1.06Zm-7.07 7.07.176.177 1.06-1.06-.176-.177-1.06 1.06Zm-3.183-.353.884-.884-1.06-1.06-.884.883 1.06 1.06Zm4.95 2.121-1.414 1.414 1.06 1.06 1.415-1.413-1.06-1.061Zm0-3.536a2.5 2.5 0 0 1 0 3.536l1.06 1.06a4 4 0 0 0 0-5.656l-1.06 1.06Zm-4.95 4.95a2.5 2.5 0 0 1 0-3.535L6.344 12a4 4 0 0 0 0 5.656l1.06-1.06Zm-1.06 1.06a4 4 0 0 0 5.657 0l-1.061-1.06a2.5 2.5 0 0 1-3.535 0l-1.061 1.06Zm7.07-7.07-.176-.177-1.06 1.06.176.178 1.06-1.061Z"
-                fill="currentColor"
-              ></path>
-            </svg>
-            <span class="ml-2">GitHub</span>
-          </a>
-        </li> */}
+
       </ul>
     </div>
   );

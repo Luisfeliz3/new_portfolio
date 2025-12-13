@@ -7,7 +7,9 @@ const ProjectsDetails = () => {
     <p>
     In most of these projects, I am incorporating 
     the use of M.E.R.N. with the MVC 
-    (Model, View, Controller) framework. 
+    (Model, View, Controller) framework. Below you will find apps hosted 
+    with <a className="render-link" href="https://sporty-urban-ecommerce.onrender.com/"> RENDER.COM </a>
+     please allow a few minutes for the apps to load Thank You! 
     </p>
   
   </div>
