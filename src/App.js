@@ -31,10 +31,8 @@ const showcasedProjects = [
 
 const otherProjects = [
   ['Payment Center', 'paymentcenter', 'https://paymentcenter-a25t.onrender.com'],
-  ['Urban Athlete', 'sporty-urban-ecommerce', 'https://sporty-urban-ecommerce.onrender.com/'],
   ['Cypress Automation Framework', 'cyptestrwa'],
   ['Prepair', 'prepair'],
-  ['Amazon Cart Demo', 'amazon-clone'],
 ];
 
 const legacySections = { '/about': 'experience', '/projects': 'work', '/resume': 'resume' };
