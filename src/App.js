@@ -142,11 +142,14 @@ export default function App() {
               <div className="project-copy">
                 <p className="eyebrow">TEST TOOLING &amp; TRIAGE</p>
                 <h3>Playwright Studio</h3>
-                <p>A React and Node prototype for running UI and API checks, inspecting failure evidence, and turning a failed run into a reviewable defect.</p>
+                <p>A local testing workspace that turns a web app URL into reviewable Playwright checks and brings browser and API results together.</p>
                 <details>
                   <summary>Read the project breakdown</summary>
-                  <p>The demo can run with confirmation shown or missing. A tester can inspect the assertion and screenshot, download the trace, and edit a templated or AI-assisted defect draft before filing it. The defect links back to the evidence.</p>
+                  <p><strong>From URL to test.</strong> Scan a page, review the suggested checks, and edit assertions before approving a headless run. Inspect or download the generated Playwright spec.</p>
+                  <p><strong>From failure to defect.</strong> Review browser and API evidence together, rerun an individual check, compare its result with a previous pass, and edit a defect draft before saving it.</p>
+                  <p><strong>What I built.</strong> React provides the workspace. A Node.js and Express backend manages discovery and runs, while Playwright and Chromium execute checks. Studio saves run history and artifacts locally and ships with a Payment Center demo.</p>
                 </details>
+                <a className="text-link" href="https://github.com/Luisfeliz3/playwright-studio/blob/main/README.md">Playwright Studio README</a>
               </div>
             </article>
           </div>
