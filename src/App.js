@@ -13,7 +13,7 @@ const showcasedProjects = [
   },
   {
     title: 'Artist Hub — Full-Stack Music Platform',
-    description: 'A platform for independent artists to share music and connect with fans through searchable profiles, shop pages, and a social feed. Artist profiles integrate YouTube channel data.',
+    description: 'Built searchable artist profiles, shop pages, and a social feed with React and Redux. The Node.js and Express backend uses MongoDB, and artist profiles integrate YouTube channel data.',
     image: 'artist-hub.jpg',
     repo: 'artist-hub',
     demo: 'https://artist-hub-frontend.onrender.com/',
@@ -21,7 +21,7 @@ const showcasedProjects = [
   },
   {
     title: 'EM Wholesales — Full-Stack E-commerce',
-    description: 'A wholesale storefront with a product catalog, shopping cart, order workflows, an admin dashboard, and Stripe checkout.',
+    description: 'Built a React storefront, a Node.js and Express API, and a MongoDB catalog. The app includes a cart, order workflows, an admin dashboard, and Stripe checkout.',
     image: 'em-wholesales.jpg',
     repo: 'em_wholesales',
     demo: 'https://em-wholesales-1.onrender.com',
@@ -62,9 +62,9 @@ export default function App() {
     <main id="main">
       <section className="hero wrap" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="dash"></span> QA AUTOMATION ENGINEER</p>
-          <h1 id="hero-title">Test what<br /><em>matters.</em></h1>
-          <p className="intro">I’m Luis Feliz. I build automated tests for critical user flows and give teams the evidence they need to decide when to ship.</p>
+          <p className="eyebrow"><span className="dash"></span> FULL-STACK DEVELOPMENT &amp; QA AUTOMATION</p>
+          <h1 id="hero-title">Build it.<br /><em>Test it.</em></h1>
+          <p className="intro">I’m Luis Feliz. I build web and mobile apps, from React interfaces to Node.js APIs and MongoDB. My enterprise QA experience shapes how I test what I build.</p>
           <div className="actions">
             <a className="button primary" href="#work">Explore my work</a>
             <a className="button" id="resume" href={`${process.env.PUBLIC_URL}/portfolio/luis-feliz-resume.pdf`}>View résumé</a>
@@ -94,8 +94,25 @@ export default function App() {
         <div className="wrap">
           <div className="section-heading">
             <div><p className="eyebrow"><span className="dash"></span> PORTFOLIO</p><h2 id="work-title">Selected work.</h2></div>
-            <p>See how I test payment flows, design release gates, and turn a failed run into a defect a developer can reproduce.</p>
+            <p>Explore the apps I’ve built independently and the automation I’ve designed to verify critical user flows.</p>
           </div>
+          <h3 className="work-category">Independent development projects</h3>
+          <ul className="project-showcase">
+            {showcasedProjects.map(({ title, description, image, repo, demo, demoLabel }) => (
+              <li key={repo}>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <div className="project-showcase-links">
+                  <a className="project-preview" href={demo} aria-label={`${demoLabel} for ${title}`}>
+                    <img src={`${process.env.PUBLIC_URL}/portfolio/projects/${image}`} alt="" loading="lazy" width="128" height="76" />
+                    <span>{demoLabel}</span>
+                  </a>
+                  <a href={`https://github.com/Luisfeliz3/${repo}`} aria-label={`${title} source on GitHub`}>Source</a>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <h3 className="work-category">QA automation projects</h3>
           <div className="projects">
             <article className="project">
               <div className="project-visual pipeline" aria-hidden="true">
@@ -135,21 +152,6 @@ export default function App() {
           </div>
           <details className="archive">
             <summary>More projects</summary>
-            <ul className="project-showcase">
-              {showcasedProjects.map(({ title, description, image, repo, demo, demoLabel }) => (
-                <li key={repo}>
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                  <div className="project-showcase-links">
-                    <a className="project-preview" href={demo} aria-label={`${demoLabel} for ${title}`}>
-                      <img src={`${process.env.PUBLIC_URL}/portfolio/projects/${image}`} alt="" loading="lazy" width="128" height="76" />
-                      <span>{demoLabel}</span>
-                    </a>
-                    <a href={`https://github.com/Luisfeliz3/${repo}`} aria-label={`${title} source on GitHub`}>Source</a>
-                  </div>
-                </li>
-              ))}
-            </ul>
             <ul className="archive-links">
               {otherProjects.map(([title, repo, demo]) => (
                 <li key={repo}>
@@ -167,7 +169,7 @@ export default function App() {
         <div className="portrait"><img src={portrait} alt="Luis Feliz" loading="lazy" width="640" height="853" /></div>
         <div>
           <p className="eyebrow"><span className="dash"></span> EXPERIENCE</p>
-          <h2 id="experience-title">QA in financial software.</h2>
+          <h2 id="experience-title">Enterprise QA experience.</h2>
           <div className="roles">
             <div>
               <h3>American Express</h3>
@@ -194,7 +196,7 @@ export default function App() {
 
       <section className="contact" id="contact" aria-labelledby="contact-title">
         <div className="wrap contact-inner">
-          <div><p className="eyebrow">GET IN TOUCH</p><h2 id="contact-title">Let’s talk quality.</h2><p>I’m interested in QA automation and SDET roles where I can help teams test critical flows and ship with confidence.</p></div>
+          <div><p className="eyebrow">GET IN TOUCH</p><h2 id="contact-title">Let’s build together.</h2><p>I’m open to full-stack, front-end, back-end, and QA automation roles.</p></div>
           <div className="actions contact-actions">
             <a className="button primary" href="mailto:luisfeliz@gmail.com">Email me</a>
             <a className="button" href="https://www.linkedin.com/in/luis-e-f-465b14192/">LinkedIn</a>
@@ -203,7 +205,7 @@ export default function App() {
         </div>
       </section>
     </main>
-    <footer className="wrap site-footer"><span>Luis Feliz · QA Automation Engineer</span><a href="#top">Back to top</a></footer>
+    <footer className="wrap site-footer"><span>Luis Feliz · Full-Stack Development &amp; QA Automation</span><a href="#top">Back to top</a></footer>
     </div>
   );
 }
