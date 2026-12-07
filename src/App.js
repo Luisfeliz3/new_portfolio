@@ -149,7 +149,10 @@ export default function App() {
                   <p><strong>From failure to defect.</strong> Review browser and API evidence together, rerun an individual check, compare its result with a previous pass, and edit a defect draft before saving it.</p>
                   <p><strong>What I built.</strong> React provides the workspace. A Node.js and Express backend manages discovery and runs, while Playwright and Chromium execute checks. Studio saves run history and artifacts locally and ships with a Payment Center demo.</p>
                 </details>
-                <a className="text-link" href="https://github.com/Luisfeliz3/playwright-studio/blob/main/README.md">Playwright Studio README</a>
+                <div className="project-links">
+                  <a className="text-link" href="https://playwright-studio-1nbv.onrender.com/">Open Playwright Studio</a>
+                  <a className="text-link" href="https://github.com/Luisfeliz3/playwright-studio/blob/main/README.md">Playwright Studio README</a>
+                </div>
               </div>
             </article>
           </div>
